@@ -64,15 +64,3 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
-
-
-
-ERC - Ethereum Request for Comments
-EIP - Ethereum Improvement Proposal
-
-ERC-20 / EIP-20 // 20 stand for no.
-we can create token or smart contract using standards like ERC-20, ERC-777 or anything else
-https://eips.ethereum.org/ follow standards from here
-
-We can use openzeppelin comtracts
-- install github repo

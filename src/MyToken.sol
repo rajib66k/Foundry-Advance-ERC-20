@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
-pragma solidity 0.8.19;
+pragma solidity ^0.8.20;
 
 contract ManualToken {
-    mapping (address => uint256) private s_balances;
+    mapping(address => uint256) private s_balances;
 
     function name() public pure returns (string memory) {
         return "Manual Token";
@@ -27,3 +27,14 @@ contract ManualToken {
         require(balanceOf(msg.sender) + balanceOf(_to) == previousBalances);
     }
 }
+
+// ERC - Ethereum Request for Comments
+// EIP - Ethereum Improvement Proposal
+
+// ERC-20 / EIP-20 // 20 stand for no.
+// we can create token or smart contract using standards like ERC-20, ERC-777 or anything else
+// https://eips.ethereum.org/ follow standards from here
+
+// We can use openzeppelin comtracts
+// - install github repo
+// - mapping foundry.toml // @openzeppelin=lib/openzeppelin-contracts
